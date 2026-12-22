@@ -1,5 +1,7 @@
 # OpenIntuneBaseline
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 <p align="center">
   <a href="https://x.com/SkipToEndpoint">
     <img alt="X (formerly Twitter) Follow" src="https://img.shields.io/twitter/follow/SkipToEndpoint?style=social&label=Follow%20on%20X" target="_blank" />
